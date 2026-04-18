@@ -1,0 +1,12 @@
+{
+    "name": "hover_30s",
+    "description": "Climb to 3 m, hold position for 30 seconds.",
+    "wind_speed": 0.0,
+    "wind_dir_deg": 0.0,
+    "wind_step_time_s": 0.0,
+    "wind_step_speed": 0.0,
+    "waypoints": [
+        {"t_s": 0.0,  "x": 0.0, "y": 0.0, "z": -3.0, "yaw": 0.0},
+        {"t_s": 30.0, "x": 0.0, "y": 0.0, "z": -3.0, "yaw": 0.0}
+    ]
+}
